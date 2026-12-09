@@ -3,9 +3,9 @@
 **Q. Wang**, P. A. Parker, and R. Lund · *Data Science in Science*, 4(1), 2565243 (2025).
 
 <figure class="paper-figure">
-  <a href="static/assets/figures/enrollment.png" aria-label="放大查看研究生人数时间序列图"><img src="static/assets/figures/enrollment.png" width="1000" height="489" alt="折线图展示了 1972 至 2021 年间美国四个研究生项目每年的在读人数。"></a>
-  <figcaption>这四个研究生项目的在读人数呈现出不同的变化趋势。我们使用这类时间序列，考察分层计数模型预测学生人数的效果。
-    <span class="sources"><a href="https://arxiv.org/pdf/2501.14698v1#page=4">原图（arXiv，图 1）</a></span>
+  <a href="static/assets/figures/recurrent-layer.png" aria-label="放大查看循环层示意图"><img src="static/assets/figures/recurrent-layer.png" width="1251" height="733" alt="上一时刻的隐藏状态和当前输入分别加权，再加上偏置，经激活函数得到当前的隐藏状态。"></a>
+  <figcaption>循环层在每个时间步把当前输入与上一步的信息结合起来。模型借此利用往年的在读人数预测未来的研究生人数。
+    <span class="sources"><a href="https://doi.org/10.1080/26941899.2025.2565243">期刊论文</a></span>
   </figcaption>
 </figure>
 
