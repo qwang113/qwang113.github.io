@@ -1,112 +1,87 @@
-@import "./styles.css";
-
-
-:root{
-    --h-title-color:#3948d2;
+:root {
+  color-scheme: light;
+  --paper: #faf8f3;
+  --ink: #292620;
+  --wine: #782e40;
+  --muted: #5f5951;
+  --rule: #d2cbbf;
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: "Segoe UI", Arial, sans-serif;
 }
-
-.header {
-    border-bottom: solid 2px var(--bs-blue);
-    z-index: 10000;
+* {box-sizing: border-box}
+body {margin:0; background:var(--paper); color:var(--ink); font:17px/1.6 var(--serif)}
+a {color:var(--wine); text-underline-offset:.19em; text-decoration-thickness:1px}
+a:hover {color:#401b24}
+a:focus-visible {outline:2px solid var(--wine); outline-offset:4px}
+.skip {position:absolute; left:1rem; top:-5rem; background:var(--paper); padding:.5rem}
+.skip:focus {top:.4rem}
+.wrap {width:min(1160px,100%); padding-inline:clamp(20px,4.2vw,56px); margin:auto}
+.site-header {border-top:5px solid var(--wine)}
+.mast {display:flex; align-items:baseline; justify-content:space-between; gap:12px 24px; flex-wrap:wrap; border-bottom:1px solid var(--rule); padding:22px 0 18px}
+.wordmark {font:25px/1.2 var(--serif); letter-spacing:-.04em; color:var(--ink); text-decoration:none}
+nav {display:flex; flex-wrap:wrap; gap:8px clamp(12px,1.8vw,24px); font:14px/1.5 var(--sans)}
+nav a {color:var(--ink); text-decoration:none}
+nav a:hover {text-decoration:underline}
+main {display:grid; grid-template-columns:clamp(210px,23vw,278px) minmax(0,1fr); gap:clamp(32px,4.6vw,66px); align-items:start; padding:48px 0 58px}
+.reading,.identity {min-width:0}
+.portrait {position:relative; overflow:hidden; width:100%; aspect-ratio:4/5}
+.portrait img {position:absolute; display:block; width:148%; height:auto; left:-1%; top:-15%}
+h1,h2,h3,p,figure {margin:0}
+h1,h2,h3 {font-weight:400}
+h1 {font-size:38px; line-height:1.12; letter-spacing:-.04em; margin-top:18px}
+h1 span {font:19px/1.3 SimSun,"Songti SC",serif; color:var(--muted); margin-left:.22em; white-space:nowrap}
+.role,.school,.contact,.office {font:15px/1.45 var(--sans)}
+.role {margin-top:10px}.school,.office {color:var(--muted)}
+.contact {border-top:1px solid var(--rule); margin-top:20px; padding-top:15px; display:flex; gap:8px 16px; flex-wrap:wrap; font-size:14px}
+.contact a:first-child {flex-basis:100%}
+.office {font-style:normal; margin-top:15px; font-size:13px; max-width:28ch}
+.section-label {margin-bottom:12px; color:var(--wine); font:600 12px/1.4 var(--sans); letter-spacing:.12em; text-transform:uppercase}
+.profile h2 {font-size:clamp(36px,3.5vw,53px); letter-spacing:-.045em; line-height:1.08; max-width:19em; text-wrap:balance}
+.profile .content {margin-top:18px; max-width:66ch; color:#39362f; font-size:18px; line-height:1.62}
+.profile .content h3 {margin:1em 0 .3em; font-size:21px; line-height:1.3}
+.profile .content ul {margin:0; padding-left:1.2em}
+.profile p+p,.record p+p {margin-top:.7em}
+.profile a {color:inherit; text-decoration-color:#b9aa9b}
+.section {border-top:1px solid var(--rule); margin-top:32px; padding-top:20px}
+.section>h2 {font-size:32px; line-height:1.15; letter-spacing:-.035em; margin-bottom:15px}
+.works h3 {font-size:clamp(21px,1.85vw,26px); line-height:1.24; letter-spacing:-.024em; text-wrap:pretty}
+.works h3 a {color:var(--ink); text-decoration:none}
+.works h3 a:hover,.works h3 a:focus-visible {text-decoration:underline}
+.works h3+p {font:14px/1.55 var(--sans); color:var(--muted); margin-top:6px}
+.works strong {color:#3d3933}
+.paper-figure {display:grid; grid-template-columns:minmax(0,1.06fr) minmax(0,1fr); align-items:center; gap:clamp(16px,2vw,28px); margin:16px 0 23px}
+.paper-figure>a {display:block; width:fit-content; max-width:100%; line-height:0; background:#fff; border:1px solid #dad5cc; padding:5px; cursor:zoom-in}
+.paper-figure img {display:block; width:auto; height:auto; max-height:213px; max-width:100%; object-fit:contain}
+figcaption {color:#4d473f; font:16px/1.53 var(--serif); max-width:35ch}
+.sources {display:flex; gap:6px 15px; flex-wrap:wrap; font:12px/1.5 var(--sans); margin-top:8px}
+.paper-figure+h3 {border-top:1px solid #e0dacf; padding-top:21px}
+.record h3 {font-size:21px; margin:14px 0 8px}.record {color:#413d36}
+.record ul {margin:0; padding-left:1.1em}.record li {padding-left:.1em}.record li+li {margin-top:.6em}
+footer {padding:16px 0 30px; border-top:1px solid var(--rule); display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:var(--muted); font:13px/1.45 var(--sans)}
+@media(max-width:820px) {
+  main {grid-template-columns:200px minmax(0,1fr); gap:30px}
 }
-
-.bg-bottom {
-    background-color: var(--h-title-color);
+@media(max-width:680px) {
+  .mast {padding:14px 0; align-items:center}.wordmark{font-size:21px}nav{font-size:13px}
+  main {display:block; padding:24px 0 36px}
+  .identity {display:grid; grid-template-columns:minmax(0,1fr) clamp(148px,43vw,182px); column-gap:12px; align-items:center}
+  .identity .person {grid-area:1/1}
+  .portrait {grid-area:1/2}
+  h1 {margin:0; font-size:32px}h1 span{font-size:17px}.role,.school{font-size:14px}
+  .contact {grid-column:1/-1; padding:0 0 14px; margin:14px 0 0; border:0; border-bottom:1px solid var(--rule)}
+  .contact a:first-child {flex-basis:auto}
+  .office {display:none}.reading {padding-top:25px}
+  .profile h2 {font-size:36px}.profile .content {font-size:17px}
+  .paper-figure {grid-template-columns:1fr; gap:9px}
+  .paper-figure img {max-height:245px}
+  figcaption {max-width:54ch}
 }
+@media print {nav,.skip,footer {display:none} body {background:white} main{display:block}.portrait{width:100px}.paper-figure{break-inside:avoid}.section{break-before:auto}}
 
-.top-section {
-    position: relative;
-    padding: 10rem 0;
-    background-position: center;
-    background-size: cover;
-    height: 25rem;
-}
-
-.top-section h2 {
-    font-weight: 400;
-}
-
-.top-section .top-section-content {
-    position: relative;
-    z-index: 1;
-}
-
-.top-section:before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: rgba(0, 0, 0, 0.5);
-}
-
-section header h2{
-    font-family: "Kanit", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji" !important;
-    color: var(--h-title-color);
-    font-size: 2.3rem;
-    line-height: 4rem;
-}
-
-section .main-body{
-    font-size: 1.3rem;
-    font-weight: 200;
-    line-height: 2.4rem;
-}
-
-
-.bg-gradient-primary-to-secondary-light {
-    background: linear-gradient(45deg, #fcfcfc, #ffffff) !important;
-}
-
-.bg-gradient-primary-to-secondary-gray {
-    background: linear-gradient(45deg, #f0f0f0, #f1f1f1) !important;
-}
-
-
-
-.on-top {
-    position: relative;
-    z-index: 10000;
-}
-
-.top-bg {
-    background-position: center;
-    background-size: fill;
-    width: 100%;
-    height: 100%;
-}
-
-.top-bg::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: rgba(0, 0, 0, 0.4);
-}
-
-
-#avatar {
-    position: relative;
-    height: 0;
-    top:min(-65px,max(-100px,calc(-1*100vw/12)));
-    max-width: 55em;
-    margin: 0 1.5rem 0 0;
-    float: right;
-    z-index: 9000;
-}
-
-#avatar img {
-    height: max(130px,min(200px,calc(100vw/6)));
-    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.2);
-}
-
-@media screen and (max-width: 991px) {
-    #avatar {
-        margin: 0;
-    }
-}
-
-
+.news-list h3 {margin:2px 0 10px; color:var(--muted); font:600 14px/1.45 var(--sans)}
+.news-list ul,.mentees ul {margin:0; padding:0; list-style:none}
+.news-list li {position:relative; padding:5px 0 5px 6.3rem; line-height:1.5}
+.news-list li>strong {position:absolute; left:0; top:8px; color:var(--muted); font:500 13px/1.55 var(--sans); font-variant-numeric:tabular-nums}
+.news-list>p {margin-top:14px}
+.mentees li {padding:6px 0; line-height:1.5}
+@media(max-width:480px){.news-list li{padding:6px 0}.news-list li>strong{display:block;position:static;margin-bottom:1px}}

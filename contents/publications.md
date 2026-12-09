@@ -1,22 +1,21 @@
-## Journal Articles
+### [Hierarchical count echo state network models with application to graduate student enrollments](https://doi.org/10.1080/26941899.2025.2565243)
 
-- **Wang, Q.**, Parker, P. A., and Lund, R. (2025). [Spatial deep convolutional neural networks](https://www.sciencedirect.com/science/article/pii/S2211675325000053). *Spatial Statistics*, **66**, 100883.
+**Q. Wang**, P. A. Parker, and R. Lund · *Data Science in Science*, 4(1), 2565243 (2025).
 
-- **Wang, Q.**, Parker, P. A., and Lund, R. (2025). [Hierarchical count echo state network models with application to graduate student enrollments](https://www.tandfonline.com/doi/full/10.1080/26941899.2025.2565243). *Data Science in Science*, **4**(1), 2565243.
+<figure class="paper-figure">
+  <a href="static/assets/figures/enrollment.png" aria-label="Enlarge the enrollment time series"><img src="static/assets/figures/enrollment.png" width="1000" height="489" alt="Line chart of annual enrollment at four U.S. graduate programs between 1972 and 2021."></a>
+  <figcaption>Enrollment follows different paths across these four graduate programs. We use series like these to study how a hierarchical count model forecasts student numbers.
+    <span class="sources"><a href="https://arxiv.org/pdf/2501.14698v1#page=4">Figure source (arXiv, Fig. 1)</a></span>
+  </figcaption>
+</figure>
 
-## Preprints
+### [Spatial deep convolutional neural networks](https://doi.org/10.1016/j.spasta.2025.100883)
 
-- Kawano, S., Vedensky, D., Dong, Q., Pawl, E., **Wang, Q.**, Parker, P. A., Li, Z. R., and Holan, S. H. (2026). [Nonprobability samples for small area estimation: A review and comparative simulation study](https://arxiv.org/abs/2608.13673). *arXiv preprint arXiv:2608.13673*.
+**Q. Wang**, P. A. Parker, and R. Lund · *Spatial Statistics*, 66, 100883 (2025).
 
-- Kei, Y. L.<sup>†</sup>, **Wang, Q.**<sup>†</sup>, Parker, P., Ribalet, F., and Hyun, S. (2026). [Change point detection for cell populations measured via flow cytometry](https://arxiv.org/abs/2603.05700). *arXiv preprint arXiv:2603.05700*.
-
-<sup>†</sup> Co-first authors.
-
-## Dissertation
-
-- **Wang, Q.** (2026). [Modern statistical methods for modeling spatial and temporal processes](https://escholarship.org/content/qt51w1t2n8/qt51w1t2n8.pdf). Ph.D. dissertation, University of California, Santa Cruz.
-
-## Manuscripts Under Review
-
-- **Wang, Q.**, Parker, P. A., and Lund, R. A spatio-temporal study of planetary snow trends. Resubmission invited (reject and resubmit), *Journal of the American Statistical Association*.
-
+<figure class="paper-figure">
+  <a href="static/assets/figures/spatial.png" aria-label="Enlarge the Eggholder simulation results"><img src="static/assets/figures/spatial.png" width="1000" height="600" alt="Four maps compare predictions of the Eggholder surface. A red rectangle in each map outlines the region withheld from training."></a>
+  <figcaption>How well can a model recover a surface across a gap in the data? The red rectangles mark the area withheld from training. The lower-right panel shows the SDCNN prediction.
+    <span class="sources"><a href="https://arxiv.org/html/2409.07559v1#S5.F5">Figure source (arXiv, Fig. 5)</a><a href="https://github.com/qwang113/Spatial-Deep-Convolutional-Neural-Networks">Code and data</a></span>
+  </figcaption>
+</figure>

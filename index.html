@@ -1,208 +1,193 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-  <meta name="description" content="Academic Webpage" />
-  <meta name="author" content="qwang113" />
-  <title id="title"></title>
-
-  <!-- Icon -->
-  <link rel="icon" type="image/x-icon" href="static/assets/favicon.ico" />
-
-  <!-- Bootstrap icons -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css" rel="stylesheet" />
-
-  <!-- Google fonts -->
-  <link rel="preconnect" href="https://fonts.gstatic.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,600;1,600&amp;display=swap" rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,300;0,500;0,600;0,700;1,300;1,500;1,600;1,700&amp;display=swap" rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,400;1,400&amp;display=swap" rel="stylesheet" />
-
-  <!-- Core theme CSS -->
-  <link type="text/css" href="static/css/styles.css" rel="stylesheet" />
-  <link type="text/css" href="static/css/main.css" rel="stylesheet" />
-
-  <!-- Bootstrap core JS -->
-  <script type="text/javascript" src="static/js/bootstrap.bundle.min.js"></script>
-
-  <!-- Markdown -->
-  <script type="text/javascript" src="static/js/marked.min.js"></script>
-
-  <!-- Mathematics -->
-  <script>
-    MathJax = {
-      tex: {
-        packages: {},
-        inlineMath: [['$', '$'], ['\\(', '\\)']],
-        displayMath: [['$$', '$$'], ['\\[', '\\]']],
-        processEscapes: false,
-        processEnvironments: true,
-        processRefs: true,
-        tags: 'all',
-        tagSide: 'right',
-        tagIndent: '0.8em',
-        useLabelIds: true,
-        maxMacros: 10000,
-        maxBuffer: 5 * 1024
-      }
-    };
-  </script>
-  <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
-
-  <!-- Core JS -->
-  <script type="text/javascript" src="static/js/scripts.js"></script>
-  <script type="text/javascript" src="static/js/js-yaml.min.js"></script>
-
-  <style>
-    /* -------- Banner Section -------- */
-    .top-section {
-      background-size: cover;
-      background-position: center;
-      height: 260px;
-      position: relative;
-    }
-
-    /* -------- Floating Avatar -------- */
-    #floating-avatar {
-      position: fixed;
-      top: 220px;
-      right: 8%;
-      z-index: 999;
-      background: white;
-      border-radius: 15px;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-      padding: 8px;
-      max-width: 240px;
-      transition: all 0.3s ease-in-out;
-    }
-
-    #floating-avatar img {
-      display: block;
-      width: 100%;
-      height: auto;
-      border-radius: 12px;
-    }
-
-    /* -------- Hover effect for desktop -------- */
-    @media (hover: hover) {
-      #floating-avatar:hover {
-        transform: scale(1.05);
-        box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
-      }
-    }
-
-    /* -------- Tablet view (768–991px) -------- */
-    @media (max-width: 991px) and (min-width: 768px) {
-      #floating-avatar {
-        top: 250px;
-        right: 5%;
-        max-width: 180px;
-      }
-    }
-
-    /* -------- Mobile view (≤767px) -------- */
-    @media (max-width: 767px) {
-      #floating-avatar {
-        position: static;
-        margin: 40px auto 40px auto; /* ✅ 往下移，避免被横幅挡住 */
-        display: flex;
-        justify-content: center;
-        max-width: 200px;
-        box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
-      }
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Qi Wang, Postdoctoral Fellow in Biostatistics at Emory University. Research on deep learning, Bayesian spatial inference, and applications in ecology, environmental science, and public health.">
+  <title>Qi Wang | Biostatistics at Emory University</title>
+  <link rel="icon" href="static/assets/favicon.ico">
+  <link rel="stylesheet" href="static/css/main.css">
+  <script defer src="static/js/marked.min.js"></script>
+  <script defer src="static/js/scripts.js"></script>
 </head>
-
 <body id="page-top">
-  <!-- Navigation -->
-  <nav class="header navbar navbar-expand-lg navbar-light fixed-top shadow-sm" id="mainNav">
-    <div class="container px-5">
-      <a id="page-top-title" class="navbar-brand fw-bold" href="#page-top"></a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive"
-        aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
-        MENU <i class="bi-list"></i>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarResponsive">
-        <ul class="navbar-nav ms-auto me-4 my-3 my-lg-0">
-          <li class="nav-item"><a class="nav-link me-lg-3" href="#page-top">Home</a></li>
-          <li class="nav-item"><a class="nav-link me-lg-3" href="#Profile">Profile</a></li>
-          <li class="nav-item"><a class="nav-link me-lg-3" href="#publications">Publications</a></li>
-          <li class="nav-item"><a class="nav-link me-lg-3" href="#Talks">Talks</a></li>
-          <li class="nav-item"><a class="nav-link me-lg-3" href="#teaching">Teaching</a></li>
-          <li class="nav-item"><a class="nav-link me-lg-3" href="#Awards">Awards</a></li>
-          <li class="nav-item">
-            <a class="nav-link me-lg-3" href="static/assets/CV.pdf" target="_blank">CV</a>
-          </li>
-        </ul>
+  <a class="skip" href="#publications">Skip to publications</a>
+  <header class="site-header"><div class="wrap"><div class="mast">
+    <a class="wordmark" href="#page-top">Qi Wang</a>
+    <nav aria-label="Main navigation"><a href="#news">News</a><a href="#projects">Projects</a><a href="#publications">Publications</a><a href="#manuscripts">Manuscripts</a><a href="#dissertation">Dissertation</a><a href="#background">Background</a><a href="#Talks">Talks</a><a href="#mentoring-and-teaching">Mentoring and Teaching</a><a href="#Awards">Awards</a><a href="static/assets/CV.pdf">CV ↗</a></nav>
+  </div></div></header>
+  <div class="wrap"><main>
+    <aside class="identity" aria-label="Profile and contact">
+      <div class="portrait"><img src="static/assets/img/qi-wang-outdoors.jpg" alt="Qi Wang" width="1280" height="1920"></div>
+      <div class="person"><h1>Qi Wang <span lang="zh">王奇</span></h1><p class="role">Postdoctoral Fellow in Biostatistics</p><p class="school">Emory University</p></div>
+      <div class="contact"><a href="mailto:qi.wang2@emory.edu">qi.wang2@emory.edu</a><a href="static/assets/CV.pdf">Curriculum vitae</a><a href="https://github.com/qwang113">GitHub</a></div>
+      <address class="office">Grace Crum Rollins Building, Office 234<br>1518 Clifton Road NE<br>Atlanta, GA 30322</address>
+    </aside>
+    <div class="reading">
+      <section class="profile" id="home" aria-labelledby="Profile">
+        <h2 id="Profile">Deep learning and Bayesian spatial inference</h2>
+        <div class="content" data-content="contents/home.md">
+<p>I integrate deep learning and other AI methods into classical Bayesian models for spatial inference, with applications in ecology, environmental science, and public health. I study how to estimate local trends where observations are sparse and how to quantify the uncertainty in those estimates.</p>
+<p>At Emory’s Rollins School of Public Health, I work with <a href="https://sph.emory.edu/profile/faculty/emily-peterson">Emily N. Peterson</a> to estimate mortality in small areas while accounting for racial misclassification and population undercounts in data for American Indian and Alaska Native communities.</p>
+<p>With <a href="https://www.paparkerstat.com/">Paul A. Parker</a> and <a href="https://engineering.ucsc.edu/voices/robert-lund-faculty/">Robert B. Lund</a>, I work on spatial and spatio-temporal statistics and their applications in climate science. One example is our study of how Northern Hemisphere snow cover has changed over time.</p>
+<h3>Research interests</h3>
+<ul>
+<li>Bayesian statistics</li>
+<li>Deep learning and other AI methods in statistics</li>
+<li>Spatial and spatio-temporal statistics</li>
+<li>Small area estimation and nonprobability sampling</li>
+<li>Non-identifiability in survey data</li>
+<li>Applications in climate science, ecology, and public health</li>
+</ul>
       </div>
-    </div>
-  </nav>
+      </section>
+      <section class="section" id="news" aria-labelledby="news-heading">
+        <h2 id="news-heading">News</h2>
+        <div class="news-list" data-content="contents/news.md">
+<h3>Meetings I plan to attend in 2027</h3>
+<ul>
+<li><strong>March 1–3</strong> <a href="https://sites.google.com/view/bayst2027">BAYST 2027: Workshop on Bayesian Structural Learning</a> · Karlsruhe Institute of Technology, Karlsruhe, Germany</li>
+<li><strong>March 14–17</strong> <a href="https://www.enar.org/meetings/spring2027/">ENAR 2027 Spring Meeting</a> · Boston, Massachusetts</li>
+<li><strong>August 8–12</strong> <a href="https://ww2.amstat.org/meetings/jsm/2027/">Joint Statistical Meetings (JSM)</a> · Chicago, Illinois</li>
+</ul>
+        </div>
+      </section>
+      <section class="section" id="projects" aria-labelledby="projects-heading">
+        <h2 id="projects-heading">Ongoing Projects</h2>
+        <div class="record" data-content="contents/projects.md">
+<ul>
+<li><strong>SPIDR</strong> (submitting soon)</li>
+<li><strong>Neural CDF</strong> — Modeling multivariate cumulative distribution functions with constrained neural networks.</li>
+<li><strong>Spatially Attentive Convolutional Echo State Networks (SAC-ESN)</strong></li>
+<li><strong>Non-identifiability in Spatial Causal Inference</strong></li>
+</ul>
+        </div>
+      </section>
+      <section class="section" id="publications" aria-labelledby="publications-heading">
+        <h2 id="publications-heading">Publications</h2>
+        <div class="works" data-content="contents/publications.md">
+<h3><a href="https://doi.org/10.1080/26941899.2025.2565243">Hierarchical count echo state network models with application to graduate student enrollments</a></h3>
+<p><strong>Q. Wang</strong>, P. A. Parker, and R. Lund · <em>Data Science in Science</em>, 4(1), 2565243 (2025).</p>
+<figure class="paper-figure">
+  <a href="static/assets/figures/enrollment.png" aria-label="Enlarge the enrollment time series"><img src="static/assets/figures/enrollment.png" width="1000" height="489" alt="Line chart of annual enrollment at four U.S. graduate programs between 1972 and 2021."></a>
+  <figcaption>Enrollment follows different paths across these four graduate programs. We use series like these to study how a hierarchical count model forecasts student numbers.
+    <span class="sources"><a href="https://arxiv.org/pdf/2501.14698v1#page=4">Figure source (arXiv, Fig. 1)</a></span>
+  </figcaption>
+</figure>
 
-  <!-- Top Section -->
-  <section class="top-section" style="background-image: url('static/assets/img/harbin-travel-1920.jpg');">
-    <div class="top-section-content">
-      <div class="container px-5">
-        <h2 id="top-section-bg-text" class="text-white display-3 lh-1 font-alt">Statistics</h2>
+<h3><a href="https://doi.org/10.1016/j.spasta.2025.100883">Spatial deep convolutional neural networks</a></h3>
+<p><strong>Q. Wang</strong>, P. A. Parker, and R. Lund · <em>Spatial Statistics</em>, 66, 100883 (2025).</p>
+<figure class="paper-figure">
+  <a href="static/assets/figures/spatial.png" aria-label="Enlarge the Eggholder simulation results"><img src="static/assets/figures/spatial.png" width="1000" height="600" alt="Four maps compare predictions of the Eggholder surface. A red rectangle in each map outlines the region withheld from training."></a>
+  <figcaption>How well can a model recover a surface across a gap in the data? The red rectangles mark the area withheld from training. The lower-right panel shows the SDCNN prediction.
+    <span class="sources"><a href="https://arxiv.org/html/2409.07559v1#S5.F5">Figure source (arXiv, Fig. 5)</a><a href="https://github.com/qwang113/Spatial-Deep-Convolutional-Neural-Networks">Code and data</a></span>
+  </figcaption>
+</figure>
+        </div>
+      </section>
+      <section class="section" id="manuscripts" aria-labelledby="manuscripts-heading">
+        <h2 id="manuscripts-heading">Manuscripts under review or revision</h2>
+        <div class="works" data-content="contents/manuscripts.md">
+<h3><a href="https://arxiv.org/abs/2608.13673">Nonprobability samples for small area estimation: A review and comparative simulation study</a></h3>
+<p>S. Kawano, D. Vedensky, Q. Dong, E. Pawl, <strong>Q. Wang</strong>, P. A. Parker, Z. R. Li, and S. H. Holan · arXiv preprint 2608.13673 (2026).</p>
+<figure class="paper-figure">
+  <a href="static/assets/figures/nonprobability.png" aria-label="Enlarge the California coverage maps"><img src="static/assets/figures/nonprobability.png" width="1200" height="1200" alt="Four maps compare local public insurance coverage in California survey microdata and three simulated nonprobability samples."></a>
+  <figcaption>The upper-left map shows public health insurance coverage in the California study population. The other maps show how local estimates change when the chance of entering the sample depends on coverage.
+    <span class="sources"><a href="https://arxiv.org/html/2608.13673v1#S3.F2">Figure source (arXiv, Fig. 2)</a></span>
+  </figcaption>
+</figure>
+
+<h3>A spatio-temporal study of planetary snow trends</h3>
+<p><strong>Q. Wang</strong>, P. A. Parker, and R. Lund · Resubmission invited, <em>Journal of the American Statistical Association</em> (2026).</p>
+<figure class="paper-figure">
+  <a href="static/assets/figures/snow.png" aria-label="Enlarge the weekly snow observation map"><img src="static/assets/figures/snow.png" width="1250" height="625" alt="Polar map showing observed snow cover in blue across northern North America, Europe and Asia during March 5–11, 1990."></a>
+  <figcaption>Blue grid cells mark where snow was observed in the Northern Hemisphere during March 5–11, 1990. This weekly snapshot is one of the maps used to study how snow cover changes over time.
+    <span class="sources"><a href="https://escholarship.org/content/qt51w1t2n8/qt51w1t2n8.pdf#page=119">Observation map (dissertation, Fig. 4.1)</a></span>
+  </figcaption>
+</figure>
+
+<h3><a href="https://arxiv.org/abs/2603.05700">Change point detection for cell populations measured via flow cytometry</a></h3>
+<p>Y. L. Kei and <strong>Q. Wang</strong> (co-first authors), P. Parker, F. Ribalet, and S. Hyun · arXiv preprint 2603.05700 (2026).</p>
+<figure class="paper-figure">
+  <a href="static/assets/figures/flow.png" aria-label="Enlarge the North Pacific cruise map"><img src="static/assets/figures/flow.png" width="2310" height="1275" alt="A yellow cruise track crosses the North Pacific, with a blue point near 33.2 degrees north."></a>
+  <figcaption>Along the cruise track, the model detects a change in the phytoplankton community near 33.2°N. The blue point marks where it occurs.
+    <span class="sources"><a href="https://arxiv.org/html/2603.05700v1#S6.F2">Figure source (arXiv, Fig. 2)</a></span>
+  </figcaption>
+</figure>
+        </div>
+      </section>
+      <section class="section" id="dissertation" aria-labelledby="dissertation-heading">
+        <h2 id="dissertation-heading">Doctoral dissertation</h2>
+        <div class="works" data-content="contents/dissertation.md">
+<h3><a href="https://escholarship.org/uc/item/51w1t2n8">Modern statistical methods for modeling spatial and temporal processes</a></h3>
+<p><strong>Q. Wang</strong> · Ph.D. dissertation, University of California, Santa Cruz (2026).</p>
+<figure class="paper-figure">
+  <a href="static/assets/figures/dissertation.png" aria-label="Enlarge the satellite temperature map"><img src="static/assets/figures/dissertation.png" width="1000" height="600" alt="A satellite map shows daytime land surface temperatures across parts of Oklahoma, Arkansas and Missouri, with white gaps where observations are missing."></a>
+  <figcaption>On August 4, 2016, a satellite measured land surface temperatures across parts of Oklahoma, Arkansas and Missouri. The white gaps show where clouds obscured the surface.
+    <span class="sources"><a href="https://escholarship.org/content/qt51w1t2n8/qt51w1t2n8.pdf#page=60">Dissertation, Fig. 2.7</a></span>
+  </figcaption>
+</figure>
+        </div>
+      </section>
+      <section class="section" id="background" aria-labelledby="background-heading">
+        <h2 id="background-heading">Background</h2>
+        <div class="record" data-content="contents/background.md">
+<h3>Academic appointment</h3>
+<p>Postdoctoral Fellow in Biostatistics, <a href="https://www.emory.edu/">Emory University</a>, August 2026–Present.<br>Department of Biostatistics and Bioinformatics, Rollins School of Public Health<br>Advised by <a href="https://sph.emory.edu/profile/faculty/emily-peterson">Emily N. Peterson</a>.</p>
+<h3>Education</h3>
+<p>Ph.D. in Statistical Science, <a href="https://www.ucsc.edu/">University of California, Santa Cruz</a> (2021–2026).<br>Advised by <a href="https://www.paparkerstat.com/">Paul A. Parker</a>.<br>M.S. in Statistics, <a href="https://uci.edu/">University of California, Irvine</a> (2019–2021). <br>B.S. in Applied Statistics, <a href="https://en.cufe.edu.cn/">Central University of Finance and Economics</a> (<a href="https://www.cufe.edu.cn/">中央财经大学</a>) (2015–2019)</p>
       </div>
+      </section>
+      <section class="section" id="Talks" aria-labelledby="Talks-heading">
+        <h2 id="Talks-heading">Talks</h2>
+        <div class="record" data-content="contents/Talks.md">
+<ul>
+<li><strong>Invited seminar</strong> at California State University, Long Beach, December 2026. <em>A spatio-temporal study of planetary snow trends</em>.</li>
+<li>(Topic-contributed Session) 2025 Joint Statistical Meetings(JSM), <em>Hierarchical Count Echo State Network Models with Application to Graduate Student Enrollments</em> in &quot;Hierarchical Modeling and Machine Learning for Complex Survey Data&quot;</li>
+<li>International Symposium on Forecasting 2025, <em>Hierarchical Count Echo State Network Models with Application to Graduate Student Enrollments</em>.</li>
+<li>(Contributed Session) 2024 Joint Statistical Meetings(JSM), <em>Spatial Deep Convolutional Neural Networks</em> in &quot;Recent Advances in Machine Learning Based Methods for Spatio-Temporal Analysis&quot;</li>
+</ul>
+      </div>
+      </section>
+      <section class="section" id="mentoring-and-teaching" aria-labelledby="mentoring-and-teaching-heading">
+        <h2 id="mentoring-and-teaching-heading">Mentoring and Teaching</h2>
+        <div class="record" id="mentoring">
+          <h3 id="mentoring-heading">Student Mentoring</h3>
+        <div class="mentees" data-content="contents/mentoring.md">
+<ul>
+<li><a href="https://campusdirectory.ucsc.edu/cd_detail?uid=ychen574">Yongqi Chen</a> · Statistical Science, University of California, Santa Cruz</li>
+<li>Yifan Cai · Economics, University of Wisconsin–Madison</li>
+</ul>
+        </div>
+        </div>
+        <div class="record" id="teaching">
+          <h3 id="teaching-heading">Teaching</h3>
+        <div class="record" data-content="contents/teaching.md">
+<ul>
+<li><p><strong>Graduate Student Instructor</strong> of UCSC <strong>STAT/CSE-266A</strong> (Graduate Level Data Visualization and Statistical Programming in R), Spring 2025. Materials available through my <a href="https://github.com/qwang113/UCSC-STATS266-Handout">GitHub</a>.</p>
+</li>
+<li><p><strong>Graduate Student Instructor</strong> of UCSC <strong>STAT-07L</strong> (Statistical Methods for the Biological, Environmental, and Health Sciences Laboratory), Summer 2021.</p>
+</li>
+<li><p><strong>Teaching Assistant</strong> of UCSC <strong>STAT-07</strong> (Statistical Methods for the Biological, Environmental, and Health Sciences), Fall, Winter, Spring 2021.</p>
+</li>
+<li><p><strong>Teaching Assistant</strong> of UCSC <strong>STAT-131</strong> (Introduction to Probability Theory), Fall 2023.</p>
+</li>
+</ul>
+      </div>
+        </div>
+      </section>
+      <section class="section" id="Awards" aria-labelledby="Awards-heading">
+        <h2 id="Awards-heading">Awards</h2>
+        <div class="record" data-content="contents/Awards.md">
+<ul>
+<li>UCSC Dissertation-Year Fellowship ($33,000 + tuition), Spring 2025</li>
+<li>UCSC First Generation Graduate Group Research and Travel Award, Spring 2025</li>
+<li>UCSC Graduate Dean&#39;s Research Travel Grant, Winter 2025</li>
+<li>UCSC Regents Fellowships, Spring 2022</li>
+</ul>
+      </div>
+      </section>
     </div>
-  </section>
-
-  <!-- Floating Avatar -->
-  <div id="floating-avatar">
-    <img src="static/assets/img/visa.jpg" alt="Qi Wang" />
-  </div>
-
-  <!-- Home -->
-  <section class="bg-gradient-primary-to-secondary-light mt5 md5" id="home" style="padding-top: 100px;">
-    <div class="container px-5">
-      <header>
-        <h2 id="home-subtitle">Qi Wang | 王奇</h2>
-      </header>
-      <div class="main-body" id="home-md"></div>
-    </div>
-  </section>
-
-  <!-- Publications -->
-  <section class="bg-gradient-primary-to-secondary-gray mt5 md5" id="publications">
-    <div class="container px-5">
-      <header>
-        <h2 id="publications-subtitle"><i class="bi bi-journals"></i>&nbsp;Publications</h2>
-      </header>
-      <div class="main-body" id="publications-md"></div>
-    </div>
-  </section>
-
-  <!-- Talks -->
-  <section class="bg-gradient-primary-to-secondary-light mt5 md5" id="Talks">
-    <div class="container px-5">
-      <header>
-        <h2 id="Talks-subtitle"><i class="bi bi-mic"></i>&nbsp;Talks</h2>
-      </header>
-      <div class="main-body" id="Talks-md"></div>
-    </div>
-  </section>
-
-  <!-- Teaching -->
-  <section class="bg-gradient-primary-to-secondary-gray mt5 md5" id="teaching">
-    <div class="container px-5">
-      <header>
-        <h2 id="teaching-subtitle"><i class="bi bi-book"></i>&nbsp;Teaching</h2>
-      </header>
-      <div class="main-body" id="teaching-md"></div>
-    </div>
-  </section>
-
-  <!-- Awards -->
-  <section class="bg-gradient-primary-to-secondary-light mt5 md5" id="Awards">
-    <div class="container px-5">
-      <header>
-        <h2 id="Awards-subtitle"><i class="bi bi-trophy"></i>&nbsp;Awards</h2>
-      </header>
-      <div class="main-body" id="Awards-md"></div>
-    </div>
-  </section>
+  </main><footer><span>Qi Wang · Emory University</span><a href="#page-top">Back to top ↑</a></footer></div>
 </body>
 </html>

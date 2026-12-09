@@ -1,3 +1,4 @@
-- (Contributed Session) 2024 Joint Statistical Meetings(JSM), *Spatial Deep Convolutional Neural Networks* in "Recent Advances in Machine Learning Based Methods for Spatio-Temporal Analysis"
+- **Invited seminar** at California State University, Long Beach, December 2026. *A spatio-temporal study of planetary snow trends*.
 - (Topic-contributed Session) 2025 Joint Statistical Meetings(JSM), *Hierarchical Count Echo State Network Models with Application to Graduate Student Enrollments* in "Hierarchical Modeling and Machine Learning for Complex Survey Data"
 - International Symposium on Forecasting 2025, *Hierarchical Count Echo State Network Models with Application to Graduate Student Enrollments*.
+- (Contributed Session) 2024 Joint Statistical Meetings(JSM), *Spatial Deep Convolutional Neural Networks* in "Recent Advances in Machine Learning Based Methods for Spatio-Temporal Analysis"

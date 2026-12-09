@@ -1,0 +1,4 @@
+- **SPIDR** (submitting soon)
+- **Neural CDF** — Modeling multivariate cumulative distribution functions with constrained neural networks.
+- **Spatially Attentive Convolutional Echo State Networks (SAC-ESN)**
+- **Non-identifiability in Spatial Causal Inference**

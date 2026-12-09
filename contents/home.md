@@ -1,23 +1,14 @@
-[![qwang113](https://img.shields.io/badge/qwang113-github-blue?logo=github)](https://github.com/qwang113)
+I integrate deep learning and other AI methods into classical Bayesian models for spatial inference, with applications in ecology, environmental science, and public health. I study how to estimate local trends where observations are sparse and how to quantify the uncertainty in those estimates.
 
-I am currently a postdoctoral fellow in Biostatistics at [**Emory University**](https://www.emory.edu/) in the [**Department of Biostatistics and Bioinformatics**](https://sph.emory.edu/departments/biostatistics-bioinformatics) at the Rollins School of Public Health. Working with [**Emily N. Peterson**](https://sph.emory.edu/profile/faculty/emily-peterson), I develop Bayesian hierarchical spatio-temporal and measurement error methods for small-area mortality estimation, with a focus on correcting racial misclassification and population undercounting in American Indian and Alaska Native health data. I also collaborate with [**Paul A. Parker**](https://www.paparkerstat.com/) and [**Robert B. Lund**](https://engineering.ucsc.edu/voices/robert-lund-faculty/) on spatial statistical methods and their applications to climate science.
+At Emory’s Rollins School of Public Health, I work with [Emily N. Peterson](https://sph.emory.edu/profile/faculty/emily-peterson) to estimate mortality in small areas while accounting for racial misclassification and population undercounts in data for American Indian and Alaska Native communities.
 
-## Contact
-Email: qi.wang2@emory.edu\
-Address: Grace Crum Rollins Building, Office 234, 1518 Clifton Road NE, Atlanta, GA 30322
+With [Paul A. Parker](https://www.paparkerstat.com/) and [Robert B. Lund](https://engineering.ucsc.edu/voices/robert-lund-faculty/), I work on spatial and spatio-temporal statistics and their applications in climate science. One example is our study of how Northern Hemisphere snow cover has changed over time.
 
-## Academic Positions
-Postdoctoral Fellow in Biostatistics, [Emory University](https://www.emory.edu/), August 2026--Present.\
-Department of Biostatistics and Bioinformatics, Rollins School of Public Health\
-Advised by [Emily N. Peterson](https://sph.emory.edu/profile/faculty/emily-peterson).
+### Research interests
 
-## Education
-🎓 Ph.D. in Statistical Science, [University of California, Santa Cruz](https://www.ucsc.edu/) (2021-2026).\
-Advised by [Paul A. Parker](https://www.paparkerstat.com/).\
-🎓 M.S. in Statistics, [University of California, Irvine](https://uci.edu/) (2019-2021). \
-🎓 B.S in Applied Statistics, [Central University of Finance and Economics](https://en.cufe.edu.cn/) ([中央财经大学](https://www.cufe.edu.cn/)) (2015-2019)
-
-## Research Interests
-**Methodology:** Small Area Estimation, Bayesian Measurement Error Models, Spatial and Spatio-Temporal Modeling, Deep Learning\
-**Applications:** Climate Science, Small-Area Mortality Surveillance, Indigenous Population Health, Health Disparities
-
+- Bayesian statistics
+- Deep learning and other AI methods in statistics
+- Spatial and spatio-temporal statistics
+- Small area estimation and nonprobability sampling
+- Non-identifiability in survey data
+- Applications in climate science, ecology, and public health
