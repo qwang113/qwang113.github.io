@@ -1,2 +1,2 @@
-- [Yongqi Chen](https://campusdirectory.ucsc.edu/cd_detail?uid=ychen574) · 加州大学圣克鲁兹分校，统计科学
-- Yifan Cai · 威斯康星大学麦迪逊分校，经济学
+- [Yongqi Chen](https://campusdirectory.ucsc.edu/cd_detail?uid=ychen574) · 加州大学圣克鲁兹分校统计科学在读博士生
+- Yifan Cai · 威斯康星大学麦迪逊分校经济学在读博士生

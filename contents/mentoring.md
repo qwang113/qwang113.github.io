@@ -1,2 +1,2 @@
-- [Yongqi Chen](https://campusdirectory.ucsc.edu/cd_detail?uid=ychen574) · Statistical Science, University of California, Santa Cruz
-- Yifan Cai · Economics, University of Wisconsin–Madison
+- [Yongqi Chen](https://campusdirectory.ucsc.edu/cd_detail?uid=ychen574) · PhD student in Statistical Science, University of California, Santa Cruz
+- Yifan Cai · PhD student in Economics, University of Wisconsin–Madison
