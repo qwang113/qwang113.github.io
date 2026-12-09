@@ -1,0 +1,101 @@
+name: Sync published CV
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/sync-cv.yml'
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: sync-published-cv
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.repository == 'qwang113/qwang113.github.io' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: write
+      packages: read
+      pages: write
+    env:
+      CV_IMAGE: ghcr.io/qwang113/academic-cv-pdf:latest
+      CV_PATH: static/assets/CV.pdf
+      CV_URL: https://qwang113.github.io/static/assets/CV.pdf
+    steps:
+      - name: Check out the website
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+
+      - name: Extract the publication PDF
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          printf '%s' "$GH_TOKEN" | docker login ghcr.io --username "$GITHUB_ACTOR" --password-stdin
+          docker pull "$CV_IMAGE"
+          # The scratch image is an envelope for the document. Its contents never run.
+          container=$(docker create "$CV_IMAGE" /unused)
+          trap 'docker rm "$container" >/dev/null' EXIT
+          docker cp "$container:/CV.pdf" "$RUNNER_TEMP/incoming-cv.pdf"
+          pdf="$RUNNER_TEMP/incoming-cv.pdf"
+          test -f "$pdf"
+          test ! -L "$pdf"
+          test -s "$pdf"
+          test "$(head -c 5 "$pdf")" = '%PDF-'
+
+      - name: Update the CV on main when the bytes change
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2 3; do
+            # Re-read main so a simultaneous website edit is retained.
+            git fetch --no-tags --depth=1 origin main
+            git checkout --detach FETCH_HEAD
+            if cmp -s "$RUNNER_TEMP/incoming-cv.pdf" "$CV_PATH"; then
+              echo "The repository already contains the current PDF."
+              exit 0
+            fi
+            install -m 0644 "$RUNNER_TEMP/incoming-cv.pdf" "$CV_PATH"
+            git add -- "$CV_PATH"
+            git commit -m 'Update published CV' -- "$CV_PATH"
+            if git push origin HEAD:refs/heads/main; then
+              exit 0
+            fi
+          done
+          echo "::error::Could not update main after three push attempts."
+          exit 1
+
+      - name: Publish and verify the PDF at its existing address
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          matches_live() {
+            curl --fail --silent --show-error --location --max-time 12 \
+              --output "$RUNNER_TEMP/live-cv.pdf" "$CV_URL?check=$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT-$(date +%s)" &&
+              cmp -s "$RUNNER_TEMP/incoming-cv.pdf" "$RUNNER_TEMP/live-cv.pdf"
+          }
+          # This also repairs a previous run that committed but failed to deploy.
+          if matches_live; then
+            echo "The live CV matches the package."
+            exit 0
+          fi
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
+          for attempt in {1..30}; do
+            sleep 20
+            if matches_live; then
+              echo "Verified the updated CV at $CV_URL"
+              exit 0
+            fi
+          done
+          echo "::error::The public CV has not yet matched the package. Check the Pages build and re-run this workflow."
+          exit 1
