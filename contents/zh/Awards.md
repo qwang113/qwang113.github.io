@@ -1,0 +1,4 @@
+- 加州大学圣克鲁兹分校博士论文年度奖学金（Dissertation-Year Fellowship），2025 年春季。奖金为 33,000 美元，另含学费资助。
+- 加州大学圣克鲁兹分校 First Generation Graduate Group 研究与差旅奖，2025 年春季。
+- 加州大学圣克鲁兹分校研究生院院长研究差旅资助（Graduate Dean's Research Travel Grant），2025 年冬季。
+- 加州大学圣克鲁兹分校校董会奖学金（Regents Fellowships），2022 年春季。

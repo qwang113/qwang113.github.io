@@ -1,0 +1,4 @@
+- **SPIDR**（即将投稿）
+- **Neural CDF**：利用带约束的神经网络对多元累积分布函数建模。
+- **Spatially Attentive Convolutional Echo State Networks（SAC-ESN）**：带空间注意力机制的卷积回声状态网络。
+- **Non-identifiability in Spatial Causal Inference**：空间因果推断中的不可识别性。

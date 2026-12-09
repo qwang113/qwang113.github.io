@@ -1,0 +1,4 @@
+- **应邀学术报告**，加州州立大学长滩分校，2026 年 12 月。报告题目为 *A spatio-temporal study of planetary snow trends*。
+- 2025 年联合统计会议（JSM），主题投稿专场“Hierarchical Modeling and Machine Learning for Complex Survey Data”。报告题目为 *Hierarchical Count Echo State Network Models with Application to Graduate Student Enrollments*。
+- 2025 年国际预测研讨会（International Symposium on Forecasting）。报告题目为 *Hierarchical Count Echo State Network Models with Application to Graduate Student Enrollments*。
+- 2024 年联合统计会议（JSM），投稿专场“Recent Advances in Machine Learning Based Methods for Spatio-Temporal Analysis”。报告题目为 *Spatial Deep Convolutional Neural Networks*。
