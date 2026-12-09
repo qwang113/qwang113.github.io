@@ -101,6 +101,6 @@ html:lang(zh) {
 html:lang(zh) body {line-height:1.75}
 html:lang(zh) .reading {overflow-wrap:anywhere}
 html:lang(zh) .wordmark,html:lang(zh) h1,html:lang(zh) .section>h2,html:lang(zh) .works h3 {letter-spacing:normal}
-html:lang(zh) .profile h2 {line-height:1.3; letter-spacing:0}
+html:lang(zh) .profile h2 {line-height:1.3; letter-spacing:0; word-break:keep-all}
 html:lang(zh) .profile .content {line-height:1.85}
 html:lang(zh) figcaption {line-height:1.7}
