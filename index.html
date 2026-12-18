@@ -37,8 +37,8 @@
       <section class="profile" id="home" aria-label="Biography">
         <div class="content" id="Profile" data-content="contents/home.md">
 <p>I am a postdoctoral fellow in the Department of Biostatistics and Bioinformatics at Emory University. In June 2026, I earned my PhD in Statistical Science from the University of California, Santa Cruz. I integrate deep learning and other AI methods into classical Bayesian models for spatial inference, with applications in ecology, environmental science, and public health.</p>
-<p>At Emory’s Rollins School of Public Health, I work with <a href="https://sph.emory.edu/profile/faculty/emily-peterson">Emily N. Peterson</a> to estimate mortality in small areas while accounting for racial misclassification and population undercounts in data for American Indian and Alaska Native communities.</p>
-<p>With <a href="https://www.paparkerstat.com/">Paul A. Parker</a> and <a href="https://engineering.ucsc.edu/voices/robert-lund-faculty/">Robert B. Lund</a>, I work on spatial and spatio-temporal statistics and their applications in climate science. One example is our study of how Northern Hemisphere snow cover has changed over time.</p>
+<p>At Emory’s Rollins School of Public Health, I work with <a href="https://sph.emory.edu/profile/faculty/emily-peterson">Emily N. Peterson</a> to estimate mortality in small areas while accounting for racial misclassification and population undercounts in data for American Indian and Alaska Native communities. We also developed <a href="https://arxiv.org/abs/2612.18080">Fiber Contraction and SPIDR</a> to measure what new data reveal about parameters that the original data cannot identify.</p>
+<p>With <a href="https://www.paparkerstat.com/">Paul A. Parker</a> and <a href="https://engineering.ucsc.edu/voices/robert-lund-faculty/">Robert B. Lund</a>, I work on spatial and spatio-temporal statistics and their applications in climate science. One example is our study of <a href="https://arxiv.org/abs/2612.28164">how Northern Hemisphere snow cover has changed over time</a>.</p>
 <h2>Research interests</h2>
 <ul>
 <li>Bayesian statistics</li>
@@ -94,23 +94,32 @@
         </div>
       </section>
       <section class="section" id="manuscripts" aria-labelledby="manuscripts-heading">
-        <h2 id="manuscripts-heading">Manuscripts under review or revision</h2>
+        <h2 id="manuscripts-heading">Preprints and manuscripts under review</h2>
         <div class="works" data-content="contents/manuscripts.md">
+<h3><a href="https://arxiv.org/abs/2612.28164">A Spatial-Temporal Study of Planetary Snow Presence Trends</a></h3>
+<p><strong>Q. Wang</strong>, P. A. Parker, R. Lund, J. Woody, and M. Wehner · <a href="https://arxiv.org/abs/2612.28164">arXiv preprint 2612.28164</a> (2026) · Resubmission invited, <em>Journal of the American Statistical Association</em>.</p>
+<figure class="paper-figure">
+  <a href="static/assets/figures/snow.png" aria-label="Enlarge the weekly snow observation map"><img src="static/assets/figures/snow.png" width="1250" height="625" alt="Polar map showing observed snow cover in blue across northern North America, Europe and Asia during March 5–11, 1990."></a>
+  <figcaption>Blue grid cells mark where snow was observed in the Northern Hemisphere during March 5–11, 1990. This weekly snapshot is one of the maps used to study how snow cover changes over time.
+    <span class="sources"><a href="https://arxiv.org/html/2612.28164v1#S2.F1">Figure source (arXiv, Fig. 1)</a></span>
+  </figcaption>
+</figure>
+
+<h3><a href="https://arxiv.org/abs/2612.18080">Learning from Additional Data under Bayesian Non-Identifiability: Two Neural Diagnostics</a></h3>
+<p><strong>Q. Wang</strong> and E. N. Peterson · <a href="https://arxiv.org/abs/2612.18080">arXiv preprint 2612.18080</a> (2026).</p>
+<figure class="paper-figure">
+  <a href="static/assets/figures/spidr.png" aria-label="Enlarge the comparison of posterior contours"><img src="static/assets/figures/spidr.png" width="2700" height="1740" alt="A blue contour follows a dashed curve of parameter pairs with the same product. A smaller red contour covers a short stretch of that curve."></a>
+  <figcaption>Many pairs of parameter values give the same product. An extra measurement narrows the range of plausible pairs from blue to red. SPIDR measures what share of the information gain comes from distinguishing pairs with the same product.
+    <span class="sources"><a href="https://arxiv.org/html/2612.18080v1#S2.F1">Figure source (arXiv, Fig. 1)</a></span>
+  </figcaption>
+</figure>
+
 <h3><a href="https://arxiv.org/abs/2608.13673">Nonprobability samples for small area estimation: A review and comparative simulation study</a></h3>
 <p>S. Kawano, D. Vedensky, Q. Dong, E. Pawl, <strong>Q. Wang</strong>, P. A. Parker, Z. R. Li, and S. H. Holan · arXiv preprint 2608.13673 (2026).</p>
 <figure class="paper-figure">
   <a href="static/assets/figures/nonprobability.png" aria-label="Enlarge the California coverage maps"><img src="static/assets/figures/nonprobability.png" width="1200" height="1200" alt="Four maps compare local public insurance coverage in California survey microdata and three simulated nonprobability samples."></a>
   <figcaption>The upper-left map shows public health insurance coverage in the California study population. The other maps show how local estimates change when the chance of entering the sample depends on coverage.
     <span class="sources"><a href="https://arxiv.org/html/2608.13673v1#S3.F2">Figure source (arXiv, Fig. 2)</a></span>
-  </figcaption>
-</figure>
-
-<h3>A spatio-temporal study of planetary snow trends</h3>
-<p><strong>Q. Wang</strong>, P. A. Parker, and R. Lund · Resubmission invited, <em>Journal of the American Statistical Association</em> (2026).</p>
-<figure class="paper-figure">
-  <a href="static/assets/figures/snow.png" aria-label="Enlarge the weekly snow observation map"><img src="static/assets/figures/snow.png" width="1250" height="625" alt="Polar map showing observed snow cover in blue across northern North America, Europe and Asia during March 5–11, 1990."></a>
-  <figcaption>Blue grid cells mark where snow was observed in the Northern Hemisphere during March 5–11, 1990. This weekly snapshot is one of the maps used to study how snow cover changes over time.
-    <span class="sources"><a href="https://escholarship.org/content/qt51w1t2n8/qt51w1t2n8.pdf#page=119">Observation map (dissertation, Fig. 4.1)</a></span>
   </figcaption>
 </figure>
 
@@ -128,7 +137,6 @@
         <h2 id="projects-heading">Ongoing Projects</h2>
         <div class="record" data-content="contents/projects.md">
 <ul>
-<li><strong>SPIDR</strong> (submitting soon)</li>
 <li><strong>Neural CDF</strong> — Modeling multivariate cumulative distribution functions with constrained neural networks.</li>
 <li><strong>Spatially Attentive Convolutional Echo State Networks (SAC-ESN)</strong></li>
 <li><strong>Non-identifiability in Spatial Causal Inference</strong></li>

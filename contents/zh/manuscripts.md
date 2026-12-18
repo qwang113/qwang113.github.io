@@ -1,3 +1,25 @@
+### [A Spatial-Temporal Study of Planetary Snow Presence Trends](https://arxiv.org/abs/2612.28164)
+
+**Q. Wang**, P. A. Parker, R. Lund, J. Woody, and M. Wehner · [arXiv 预印本 2612.28164](https://arxiv.org/abs/2612.28164)（2026 年） · *Journal of the American Statistical Association* 邀请修改后重投。
+
+<figure class="paper-figure">
+  <a href="static/assets/figures/snow.png" aria-label="放大查看该周的积雪观测图"><img src="static/assets/figures/snow.png" width="1250" height="625" alt="极区地图用蓝色标出 1990 年 3 月 5 日至 11 日在北美、欧洲和亚洲北部观测到的积雪。"></a>
+  <figcaption>蓝色网格表示 1990 年 3 月 5 日至 11 日北半球观测到积雪的区域。这是研究积雪覆盖随时间变化所用的逐周观测图之一。
+    <span class="sources"><a href="https://arxiv.org/html/2612.28164v1#S2.F1">原图（arXiv，图 1）</a></span>
+  </figcaption>
+</figure>
+
+### [Learning from Additional Data under Bayesian Non-Identifiability: Two Neural Diagnostics](https://arxiv.org/abs/2612.18080)
+
+**Q. Wang** and E. N. Peterson · [arXiv 预印本 2612.18080](https://arxiv.org/abs/2612.18080)（2026 年）。
+
+<figure class="paper-figure">
+  <a href="static/assets/figures/spidr.png" aria-label="放大查看引入锚点数据前后的后验分布"><img src="static/assets/figures/spidr.png" width="2700" height="1740" alt="虚线连接乘积相同的参数对。蓝色等高线沿虚线延伸，红色等高线集中在其中一小段。"></a>
+  <figcaption>只知道两个参数的乘积时，许多参数组合都符合观测结果（蓝色）。加入一次额外测量后，可能的范围缩小了（红色）。SPIDR 衡量新增信息中有多大比例用于区分乘积相同的参数组合。
+    <span class="sources"><a href="https://arxiv.org/html/2612.18080v1#S2.F1">原图（arXiv，图 1）</a></span>
+  </figcaption>
+</figure>
+
 ### [Nonprobability samples for small area estimation: A review and comparative simulation study](https://arxiv.org/abs/2608.13673)
 
 S. Kawano, D. Vedensky, Q. Dong, E. Pawl, **Q. Wang**, P. A. Parker, Z. R. Li, and S. H. Holan · arXiv preprint 2608.13673 (2026).
@@ -6,17 +28,6 @@ S. Kawano, D. Vedensky, Q. Dong, E. Pawl, **Q. Wang**, P. A. Parker, Z. R. Li, a
   <a href="static/assets/figures/nonprobability.png" aria-label="放大查看加州公共医疗保险覆盖率地图"><img src="static/assets/figures/nonprobability.png" width="1200" height="1200" alt="四幅地图分别基于加州调查微观数据和三组模拟的非概率样本，对比各地的公共医疗保险覆盖率。"></a>
   <figcaption>左上图显示加州研究人群中各地的公共医疗保险覆盖率。其余三图展示了当一个人入样的概率与其参保情况有关时，各地覆盖率的估计值如何变化。
     <span class="sources"><a href="https://arxiv.org/html/2608.13673v1#S3.F2">原图（arXiv，图 2）</a></span>
-  </figcaption>
-</figure>
-
-### A spatio-temporal study of planetary snow trends
-
-**Q. Wang**, P. A. Parker, and R. Lund · Resubmission invited, *Journal of the American Statistical Association* (2026).
-
-<figure class="paper-figure">
-  <a href="static/assets/figures/snow.png" aria-label="放大查看该周的积雪观测图"><img src="static/assets/figures/snow.png" width="1250" height="625" alt="极区地图用蓝色标出 1990 年 3 月 5 日至 11 日在北美、欧洲和亚洲北部观测到的积雪。"></a>
-  <figcaption>蓝色网格表示 1990 年 3 月 5 日至 11 日北半球观测到积雪的区域。这是研究积雪覆盖随时间变化所用的逐周观测图之一。
-    <span class="sources"><a href="https://escholarship.org/content/qt51w1t2n8/qt51w1t2n8.pdf#page=119">观测图（博士论文，图 4.1）</a></span>
   </figcaption>
 </figure>
 

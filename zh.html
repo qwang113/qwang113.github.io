@@ -24,7 +24,7 @@
         <a lang="zh-Hans" hreflang="zh-Hans" href="zh.html" aria-current="page">中文</a>
       </nav>
     </div>
-    <nav aria-label="主导航"><a href="#news">近况</a><a href="#background">学术经历</a><a href="#publications">已发表论文</a><a href="#manuscripts">在审稿件</a><a href="#projects">研究项目</a><a href="#dissertation">博士论文</a><a href="#Talks" lang="en">Talks</a><a href="#mentoring-and-teaching">学生指导与教学</a><a href="#Awards">荣誉与奖励</a><a href="static/assets/CV.pdf">简历 ↗</a></nav>
+    <nav aria-label="主导航"><a href="#news">近况</a><a href="#background">学术经历</a><a href="#publications">已发表论文</a><a href="#manuscripts">预印本与在审稿件</a><a href="#projects">研究项目</a><a href="#dissertation">博士论文</a><a href="#Talks" lang="en">Talks</a><a href="#mentoring-and-teaching">学生指导与教学</a><a href="#Awards">荣誉与奖励</a><a href="static/assets/CV.pdf">简历 ↗</a></nav>
   </div></div></header>
   <div class="wrap"><main>
     <aside class="identity" aria-label="个人简介与联系方式">
@@ -37,8 +37,8 @@
       <section class="profile" id="home" aria-label="个人简介">
         <div class="content" id="Profile" data-content="contents/zh/home.md">
 <p>我目前在埃默里大学生物统计与生物信息学系从事博士后研究。2026 年 6 月，我在加州大学圣克鲁兹分校获得统计科学博士学位。我将深度学习等人工智能方法融入经典贝叶斯模型，用于生态学、环境科学和公共卫生中的空间推断。</p>
-<p>在埃默里大学罗林斯公共卫生学院，我与 <a href="https://sph.emory.edu/profile/faculty/emily-peterson">Emily N. Peterson</a> 合作，研究美国印第安人和阿拉斯加原住民社区的小区域死亡率估计，重点考虑数据中种族身份错记和人口漏计带来的偏差。</p>
-<p>我也与 <a href="https://www.paparkerstat.com/">Paul A. Parker</a> 和 <a href="https://engineering.ucsc.edu/voices/robert-lund-faculty/">Robert B. Lund</a> 合作研究空间统计、时空统计及其在气候科学中的应用。例如，我们利用观测数据研究北半球积雪覆盖的长期变化。</p>
+<p>在埃默里大学罗林斯公共卫生学院，我与 <a href="https://sph.emory.edu/profile/faculty/emily-peterson">Emily N. Peterson</a> 合作，研究美国印第安人和阿拉斯加原住民社区的小区域死亡率估计，重点考虑数据中种族身份错记和人口漏计带来的偏差。我们还提出了 <a href="https://arxiv.org/abs/2612.18080">Fiber Contraction 和 SPIDR</a> 两种诊断方法，用于衡量新增数据能为原本无法识别的参数提供多少信息。</p>
+<p>我也与 <a href="https://www.paparkerstat.com/">Paul A. Parker</a> 和 <a href="https://engineering.ucsc.edu/voices/robert-lund-faculty/">Robert B. Lund</a> 合作研究空间统计、时空统计及其在气候科学中的应用。例如，我们利用观测数据研究<a href="https://arxiv.org/abs/2612.28164">北半球积雪覆盖的长期变化</a>。</p>
 <h2>研究方向</h2>
 <ul>
 <li>贝叶斯统计</li>
@@ -94,23 +94,32 @@
         </div>
       </section>
       <section class="section" id="manuscripts" aria-labelledby="manuscripts-heading">
-        <h2 id="manuscripts-heading">审稿或返修中的论文</h2>
+        <h2 id="manuscripts-heading">预印本与在审稿件</h2>
         <div class="works" data-content="contents/zh/manuscripts.md">
+<h3><a href="https://arxiv.org/abs/2612.28164">A Spatial-Temporal Study of Planetary Snow Presence Trends</a></h3>
+<p><strong>Q. Wang</strong>, P. A. Parker, R. Lund, J. Woody, and M. Wehner · <a href="https://arxiv.org/abs/2612.28164">arXiv 预印本 2612.28164</a>（2026 年） · <em>Journal of the American Statistical Association</em> 邀请修改后重投。</p>
+<figure class="paper-figure">
+  <a href="static/assets/figures/snow.png" aria-label="放大查看该周的积雪观测图"><img src="static/assets/figures/snow.png" width="1250" height="625" alt="极区地图用蓝色标出 1990 年 3 月 5 日至 11 日在北美、欧洲和亚洲北部观测到的积雪。"></a>
+  <figcaption>蓝色网格表示 1990 年 3 月 5 日至 11 日北半球观测到积雪的区域。这是研究积雪覆盖随时间变化所用的逐周观测图之一。
+    <span class="sources"><a href="https://arxiv.org/html/2612.28164v1#S2.F1">原图（arXiv，图 1）</a></span>
+  </figcaption>
+</figure>
+
+<h3><a href="https://arxiv.org/abs/2612.18080">Learning from Additional Data under Bayesian Non-Identifiability: Two Neural Diagnostics</a></h3>
+<p><strong>Q. Wang</strong> and E. N. Peterson · <a href="https://arxiv.org/abs/2612.18080">arXiv 预印本 2612.18080</a>（2026 年）。</p>
+<figure class="paper-figure">
+  <a href="static/assets/figures/spidr.png" aria-label="放大查看引入锚点数据前后的后验分布"><img src="static/assets/figures/spidr.png" width="2700" height="1740" alt="虚线连接乘积相同的参数对。蓝色等高线沿虚线延伸，红色等高线集中在其中一小段。"></a>
+  <figcaption>只知道两个参数的乘积时，许多参数组合都符合观测结果（蓝色）。加入一次额外测量后，可能的范围缩小了（红色）。SPIDR 衡量新增信息中有多大比例用于区分乘积相同的参数组合。
+    <span class="sources"><a href="https://arxiv.org/html/2612.18080v1#S2.F1">原图（arXiv，图 1）</a></span>
+  </figcaption>
+</figure>
+
 <h3><a href="https://arxiv.org/abs/2608.13673">Nonprobability samples for small area estimation: A review and comparative simulation study</a></h3>
 <p>S. Kawano, D. Vedensky, Q. Dong, E. Pawl, <strong>Q. Wang</strong>, P. A. Parker, Z. R. Li, and S. H. Holan · arXiv preprint 2608.13673 (2026).</p>
 <figure class="paper-figure">
   <a href="static/assets/figures/nonprobability.png" aria-label="放大查看加州公共医疗保险覆盖率地图"><img src="static/assets/figures/nonprobability.png" width="1200" height="1200" alt="四幅地图分别基于加州调查微观数据和三组模拟的非概率样本，对比各地的公共医疗保险覆盖率。"></a>
   <figcaption>左上图显示加州研究人群中各地的公共医疗保险覆盖率。其余三图展示了当一个人入样的概率与其参保情况有关时，各地覆盖率的估计值如何变化。
     <span class="sources"><a href="https://arxiv.org/html/2608.13673v1#S3.F2">原图（arXiv，图 2）</a></span>
-  </figcaption>
-</figure>
-
-<h3>A spatio-temporal study of planetary snow trends</h3>
-<p><strong>Q. Wang</strong>, P. A. Parker, and R. Lund · Resubmission invited, <em>Journal of the American Statistical Association</em> (2026).</p>
-<figure class="paper-figure">
-  <a href="static/assets/figures/snow.png" aria-label="放大查看该周的积雪观测图"><img src="static/assets/figures/snow.png" width="1250" height="625" alt="极区地图用蓝色标出 1990 年 3 月 5 日至 11 日在北美、欧洲和亚洲北部观测到的积雪。"></a>
-  <figcaption>蓝色网格表示 1990 年 3 月 5 日至 11 日北半球观测到积雪的区域。这是研究积雪覆盖随时间变化所用的逐周观测图之一。
-    <span class="sources"><a href="https://escholarship.org/content/qt51w1t2n8/qt51w1t2n8.pdf#page=119">观测图（博士论文，图 4.1）</a></span>
   </figcaption>
 </figure>
 
@@ -128,7 +137,6 @@
         <h2 id="projects-heading">在研项目</h2>
         <div class="record" data-content="contents/zh/projects.md">
 <ul>
-<li><strong>SPIDR</strong>（即将投稿）</li>
 <li><strong>Neural CDF</strong>：利用带约束的神经网络对多元累积分布函数建模。</li>
 <li><strong>Spatially Attentive Convolutional Echo State Networks（SAC-ESN）</strong>：带空间注意力机制的卷积回声状态网络。</li>
 <li><strong>Non-identifiability in Spatial Causal Inference</strong>：空间因果推断中的不可识别性。</li>
