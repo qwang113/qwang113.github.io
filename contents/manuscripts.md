@@ -14,9 +14,9 @@
 **Q. Wang** and E. N. Peterson · [arXiv preprint 2612.18080](https://arxiv.org/abs/2612.18080) (2026).
 
 <figure class="paper-figure">
-  <a href="static/assets/figures/spidr.png" aria-label="Enlarge the comparison of posterior contours"><img src="static/assets/figures/spidr.png" width="2700" height="1740" alt="A blue contour follows a dashed curve of parameter pairs with the same product. A smaller red contour covers a short stretch of that curve."></a>
-  <figcaption>Many pairs of parameter values give the same product. An extra measurement narrows the range of plausible pairs from blue to red. SPIDR measures what share of the information gain comes from distinguishing pairs with the same product.
-    <span class="sources"><a href="https://arxiv.org/html/2612.18080v1#S2.F1">Figure source (arXiv, Fig. 1)</a></span>
+  <a href="static/assets/figures/spidr-fig2.png" aria-label="Enlarge Figure 2 comparing three SPIDR values"><img class="full-width" src="static/assets/figures/spidr-fig2.png" width="864" height="708" alt="Three columns compare posterior distributions before (dashed blue) and after (solid red) adding data. The bottom bars divide the information gain into across-fiber and within-fiber contributions."></a>
+  <figcaption>SPIDR measures the share of new information that helps distinguish parameter pairs with the same product. From left to right, that share is 8.4%, 53.4%, and 99.8%.
+    <span class="sources"><a href="https://arxiv.org/html/2612.18080v1#S3.F2">Figure source (arXiv, Fig. 2)</a></span>
   </figcaption>
 </figure>
 
